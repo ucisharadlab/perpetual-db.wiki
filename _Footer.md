@@ -8,7 +8,7 @@ mvn clean install -DskipTests
 
 2) In order to start perpetual-db, go to the apps/ director and issue the following command:
 
-```mvn exec:exec
+``` mvn exec:exec
 
 3) In order to add a new function in perpetual db, you need to copy the java file to the example/ directory. You need to run the following commands to generate the .jar file.
 
