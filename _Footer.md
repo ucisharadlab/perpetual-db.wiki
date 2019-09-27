@@ -2,8 +2,9 @@ Build Instruction:
 
 1) Please downloaded the code base in your preferred directory. In order to build the codebase, please go to the parent directory and issue the following command:
 
-```mvn clean install -DskipTests
-
+```
+mvn clean install -DskipTests
+```
 
 2) In order to start perpetual-db, go to the apps/ director and issue the following command:
 
