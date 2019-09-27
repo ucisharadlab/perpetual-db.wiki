@@ -1,6 +1,6 @@
 Build Instruction:
 
-1) Once downloaded the code base, please go to the parent directory and issue the following command:
+1) Please downloaded the code base in your preferred directory. In order to build the codebase, please go to the parent directory and issue the following command:
 ```
 mvn clean install -DskipTests
 ```
